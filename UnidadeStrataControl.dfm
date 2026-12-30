@@ -246,76 +246,71 @@ object FormularioStrataControl: TfFormularioStrataControl
     ParentColor = False
     StyleElements = []
     TabOrder = 2
-    object btnIniciar: TButton
+    object btnIniciar: TSpeedButton
       Left = 0
       Top = 20
       Width = 256
       Height = 68
-      Caption = '▶  Iniciar'
+      Caption = 'INICIAR'
       Font.Charset = DEFAULT_CHARSET
       Font.Color = clWhite
       Font.Height = -22
       Font.Name = 'Segoe UI'
       Font.Style = [fsBold]
       ParentFont = False
-      TabOrder = 0
       OnClick = btnIniciarClick
     end
-    object btnDesligar: TButton
+    object btnDesligar: TSpeedButton
       Left = 274
       Top = 20
       Width = 256
       Height = 68
-      Caption = '■  Desligar'
+      Caption = 'DESLIGAR'
       Font.Charset = DEFAULT_CHARSET
       Font.Color = clWhite
       Font.Height = -22
       Font.Name = 'Segoe UI'
       Font.Style = [fsBold]
       ParentFont = False
-      TabOrder = 1
       OnClick = btnDesligarClick
     end
-    object btnAbrirApi: TButton
+    object btnAbrirApi: TSpeedButton
       Left = 578
       Top = 20
       Width = 222
       Height = 68
-      Caption = '◎  Abrir API'
+      Caption = 'ABRIR API'
       Font.Charset = DEFAULT_CHARSET
       Font.Height = -20
       Font.Name = 'Segoe UI'
       Font.Style = [fsBold]
       ParentFont = False
-      TabOrder = 3
       OnClick = btnAbrirApiClick
     end
-    object btnCopiarLog: TButton
+    object btnCopiarLog: TSpeedButton
       Left = 818
       Top = 20
       Width = 222
       Height = 68
-      Caption = '▣  Copiar log'
+      Caption = 'COPIAR LOG'
       Font.Charset = DEFAULT_CHARSET
       Font.Height = -20
       Font.Name = 'Segoe UI'
       Font.Style = [fsBold]
       ParentFont = False
-      TabOrder = 4
       OnClick = btnCopiarLogClick
     end
-    object btnPastaLogs: TButton
+    object btnPastaLogs: TSpeedButton
       Left = 1058
       Top = 20
       Width = 262
       Height = 68
-      Caption = '▰  Pasta de logs'
+      Caption = 'PASTA DE LOGS'
       Font.Charset = DEFAULT_CHARSET
       Font.Height = -20
       Font.Name = 'Segoe UI'
       Font.Style = [fsBold]
       ParentFont = False
-      TabOrder = 5
       OnClick = btnPastaLogsClick
     end
     object pbAtividade: TProgressBar
@@ -323,7 +318,6 @@ object FormularioStrataControl: TfFormularioStrataControl
       Top = 110
       Width = 1320
       Height = 28
-      TabOrder = 2
     end
   end
   object lblRegistro: TLabel
@@ -339,7 +333,7 @@ object FormularioStrataControl: TfFormularioStrataControl
     Font.Style = [fsBold]
     ParentFont = False
   end
-  object btnLimparLog: TButton
+  object btnLimparLog: TSpeedButton
     Left = 1200
     Top = 612
     Width = 148
