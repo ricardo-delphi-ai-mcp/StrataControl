@@ -182,6 +182,21 @@ begin
   cbModeloPoly.Font.Color := COR_TEXTO;
   cbContextoStrata.Font.Color := COR_TEXTO;
   cbContextoPoly.Font.Color := COR_TEXTO;
+
+  { Remove os elementos visuais do tema do Windows nos ComboBox.
+    HandleNeeded garante que o tema escuro seja aplicado ao HWND real. }
+  cbModeloStrata.StyleElements := [];
+  cbModeloPoly.StyleElements := [];
+  cbContextoStrata.StyleElements := [];
+  cbContextoPoly.StyleElements := [];
+  cbModeloStrata.HandleNeeded;
+  cbModeloPoly.HandleNeeded;
+  cbContextoStrata.HandleNeeded;
+  cbContextoPoly.HandleNeeded;
+  SetWindowTheme(cbModeloStrata.Handle, 'DarkMode_Explorer', nil);
+  SetWindowTheme(cbModeloPoly.Handle, 'DarkMode_Explorer', nil);
+  SetWindowTheme(cbContextoStrata.Handle, 'DarkMode_Explorer', nil);
+  SetWindowTheme(cbContextoPoly.Handle, 'DarkMode_Explorer', nil);
   { SpeedButtons usam pintura VCL, evitando o tema nativo branco do Windows. }
   btnIniciar.Color := COR_ACCENT;
   btnIniciar.ParentBackground := False;
@@ -233,6 +248,9 @@ begin
     SetWindowTheme(cbContextoStrata.Handle, 'DarkMode_Explorer', nil);
   if cbContextoPoly.HandleAllocated then
     SetWindowTheme(cbContextoPoly.Handle, 'DarkMode_Explorer', nil);
+  pbAtividade.StyleElements := [];
+  pbAtividade.HandleNeeded;
+  SetWindowTheme(pbAtividade.Handle, 'DarkMode_Explorer', nil);
   pbAtividade.Style := pbstNormal;
   pbAtividade.Position := 0;
 
