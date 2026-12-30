@@ -33,14 +33,14 @@ type
     pnAcoes: TPanel;
     lblStatusStrata: TLabel;
     lblStatusPoly: TLabel;
-    btnIniciar: TButton;
-    btnDesligar: TButton;
-    btnAbrirApi: TButton;
-    btnCopiarLog: TButton;
-    btnPastaLogs: TButton;
+    btnIniciar: TSpeedButton;
+    btnDesligar: TSpeedButton;
+    btnAbrirApi: TSpeedButton;
+    btnCopiarLog: TSpeedButton;
+    btnPastaLogs: TSpeedButton;
     pbAtividade: TProgressBar;
     lblRegistro: TLabel;
-    btnLimparLog: TButton;
+    btnLimparLog: TSpeedButton;
     memoLog: TMemo;
     pnRodape: TPanel;
     lblRodapeEsq: TLabel;
@@ -182,13 +182,45 @@ begin
   cbModeloPoly.Font.Color := COR_TEXTO;
   cbContextoStrata.Font.Color := COR_TEXTO;
   cbContextoPoly.Font.Color := COR_TEXTO;
+  { SpeedButtons usam pintura VCL, evitando o tema nativo branco do Windows. }
+  btnIniciar.Flat := False;
+  btnIniciar.Transparent := False;
+  btnIniciar.Color := COR_ACCENT;
   btnIniciar.Font.Color := clWhite;
   btnIniciar.Font.Style := [fsBold];
+
+  btnDesligar.Flat := False;
+  btnDesligar.Transparent := False;
+  btnDesligar.Color := COR_BOTAO;
   btnDesligar.Font.Color := COR_TEXTO;
+  btnDesligar.Font.Style := [fsBold];
+
+  btnAbrirApi.Flat := False;
+  btnAbrirApi.Transparent := False;
+  btnAbrirApi.Color := COR_BOTAO;
   btnAbrirApi.Font.Color := COR_TEXTO;
+  btnCopiarLog.Flat := False;
+  btnCopiarLog.Transparent := False;
+  btnCopiarLog.Color := COR_BOTAO;
   btnCopiarLog.Font.Color := COR_TEXTO;
+  btnPastaLogs.Flat := False;
+  btnPastaLogs.Transparent := False;
+  btnPastaLogs.Color := COR_BOTAO;
   btnPastaLogs.Font.Color := COR_TEXTO;
+  btnLimparLog.Flat := False;
+  btnLimparLog.Transparent := False;
+  btnLimparLog.Color := COR_BOTAO;
   btnLimparLog.Font.Color := COR_TEXTO;
+
+  { Ativa o modo escuro dos controles comuns do Windows 11. }
+  if cbModeloStrata.HandleAllocated then
+    SetWindowTheme(cbModeloStrata.Handle, 'DarkMode_Explorer', nil);
+  if cbModeloPoly.HandleAllocated then
+    SetWindowTheme(cbModeloPoly.Handle, 'DarkMode_Explorer', nil);
+  if cbContextoStrata.HandleAllocated then
+    SetWindowTheme(cbContextoStrata.Handle, 'DarkMode_Explorer', nil);
+  if cbContextoPoly.HandleAllocated then
+    SetWindowTheme(cbContextoPoly.Handle, 'DarkMode_Explorer', nil);
   pbAtividade.Style := pbstNormal;
   pbAtividade.Position := 0;
 
