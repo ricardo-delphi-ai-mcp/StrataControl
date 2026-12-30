@@ -1,0 +1,22 @@
+# Artefatos de build do Delphi
+*.dcu
+*.exe
+*.dll
+*.lib
+*.obj
+*.tds
+*.map
+*.rsm
+
+# Estado local do IDE / arquivos pessoais
+*.local
+__history/
+__recovery/
+*.~*~
+
+# Configuração runtime do aplicativo (gerada pelo StrataControl.ini)
+StrataControl.ini
+
+# Backups criados pelo app
+*.bak
+*.bak-stratacontrol
