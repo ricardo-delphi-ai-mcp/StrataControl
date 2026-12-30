@@ -185,6 +185,7 @@ begin
   { SpeedButtons usam pintura VCL, evitando o tema nativo branco do Windows. }
   btnIniciar.Color := COR_ACCENT;
   btnIniciar.ParentBackground := False;
+  btnIniciar.StyleElements := [];
   btnIniciar.BevelOuter := bvNone;
   btnIniciar.Cursor := crHandPoint;
   btnIniciar.Font.Color := clWhite;
@@ -192,6 +193,7 @@ begin
 
   btnDesligar.Color := COR_BOTAO;
   btnDesligar.ParentBackground := False;
+  btnDesligar.StyleElements := [];
   btnDesligar.BevelOuter := bvNone;
   btnDesligar.Cursor := crHandPoint;
   btnDesligar.Font.Color := COR_TEXTO;
@@ -199,21 +201,25 @@ begin
 
   btnAbrirApi.Color := COR_BOTAO;
   btnAbrirApi.ParentBackground := False;
+  btnAbrirApi.StyleElements := [];
   btnAbrirApi.BevelOuter := bvNone;
   btnAbrirApi.Cursor := crHandPoint;
   btnAbrirApi.Font.Color := COR_TEXTO;
   btnCopiarLog.Color := COR_BOTAO;
   btnCopiarLog.ParentBackground := False;
+  btnCopiarLog.StyleElements := [];
   btnCopiarLog.BevelOuter := bvNone;
   btnCopiarLog.Cursor := crHandPoint;
   btnCopiarLog.Font.Color := COR_TEXTO;
   btnPastaLogs.Color := COR_BOTAO;
   btnPastaLogs.ParentBackground := False;
+  btnPastaLogs.StyleElements := [];
   btnPastaLogs.BevelOuter := bvNone;
   btnPastaLogs.Cursor := crHandPoint;
   btnPastaLogs.Font.Color := COR_TEXTO;
   btnLimparLog.Color := COR_BOTAO;
   btnLimparLog.ParentBackground := False;
+  btnLimparLog.StyleElements := [];
   btnLimparLog.BevelOuter := bvNone;
   btnLimparLog.Cursor := crHandPoint;
   btnLimparLog.Font.Color := COR_TEXTO;
