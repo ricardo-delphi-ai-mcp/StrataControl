@@ -189,10 +189,6 @@ begin
   cbModeloPoly.StyleElements := [];
   cbContextoStrata.StyleElements := [];
   cbContextoPoly.StyleElements := [];
-  cbModeloStrata.HandleNeeded;
-  cbModeloPoly.HandleNeeded;
-  cbContextoStrata.HandleNeeded;
-  cbContextoPoly.HandleNeeded;
   SetWindowTheme(cbModeloStrata.Handle, 'DarkMode_Explorer', nil);
   SetWindowTheme(cbModeloPoly.Handle, 'DarkMode_Explorer', nil);
   SetWindowTheme(cbContextoStrata.Handle, 'DarkMode_Explorer', nil);
@@ -249,7 +245,6 @@ begin
   if cbContextoPoly.HandleAllocated then
     SetWindowTheme(cbContextoPoly.Handle, 'DarkMode_Explorer', nil);
   pbAtividade.StyleElements := [];
-  pbAtividade.HandleNeeded;
   SetWindowTheme(pbAtividade.Handle, 'DarkMode_Explorer', nil);
   pbAtividade.Style := pbstNormal;
   pbAtividade.Position := 0;
