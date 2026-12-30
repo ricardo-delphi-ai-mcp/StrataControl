@@ -33,14 +33,14 @@ type
     pnAcoes: TPanel;
     lblStatusStrata: TLabel;
     lblStatusPoly: TLabel;
-    btnIniciar: TSpeedButton;
-    btnDesligar: TSpeedButton;
-    btnAbrirApi: TSpeedButton;
-    btnCopiarLog: TSpeedButton;
-    btnPastaLogs: TSpeedButton;
+    btnIniciar: TPanel;
+    btnDesligar: TPanel;
+    btnAbrirApi: TPanel;
+    btnCopiarLog: TPanel;
+    btnPastaLogs: TPanel;
     pbAtividade: TProgressBar;
     lblRegistro: TLabel;
-    btnLimparLog: TSpeedButton;
+    btnLimparLog: TPanel;
     memoLog: TMemo;
     pnRodape: TPanel;
     lblRodapeEsq: TLabel;
@@ -183,33 +183,39 @@ begin
   cbContextoStrata.Font.Color := COR_TEXTO;
   cbContextoPoly.Font.Color := COR_TEXTO;
   { SpeedButtons usam pintura VCL, evitando o tema nativo branco do Windows. }
-  btnIniciar.Flat := False;
-  btnIniciar.Transparent := False;
   btnIniciar.Color := COR_ACCENT;
+  btnIniciar.ParentBackground := False;
+  btnIniciar.BevelOuter := bvNone;
+  btnIniciar.Cursor := crHandPoint;
   btnIniciar.Font.Color := clWhite;
   btnIniciar.Font.Style := [fsBold];
 
-  btnDesligar.Flat := False;
-  btnDesligar.Transparent := False;
   btnDesligar.Color := COR_BOTAO;
+  btnDesligar.ParentBackground := False;
+  btnDesligar.BevelOuter := bvNone;
+  btnDesligar.Cursor := crHandPoint;
   btnDesligar.Font.Color := COR_TEXTO;
   btnDesligar.Font.Style := [fsBold];
 
-  btnAbrirApi.Flat := False;
-  btnAbrirApi.Transparent := False;
   btnAbrirApi.Color := COR_BOTAO;
+  btnAbrirApi.ParentBackground := False;
+  btnAbrirApi.BevelOuter := bvNone;
+  btnAbrirApi.Cursor := crHandPoint;
   btnAbrirApi.Font.Color := COR_TEXTO;
-  btnCopiarLog.Flat := False;
-  btnCopiarLog.Transparent := False;
   btnCopiarLog.Color := COR_BOTAO;
+  btnCopiarLog.ParentBackground := False;
+  btnCopiarLog.BevelOuter := bvNone;
+  btnCopiarLog.Cursor := crHandPoint;
   btnCopiarLog.Font.Color := COR_TEXTO;
-  btnPastaLogs.Flat := False;
-  btnPastaLogs.Transparent := False;
   btnPastaLogs.Color := COR_BOTAO;
+  btnPastaLogs.ParentBackground := False;
+  btnPastaLogs.BevelOuter := bvNone;
+  btnPastaLogs.Cursor := crHandPoint;
   btnPastaLogs.Font.Color := COR_TEXTO;
-  btnLimparLog.Flat := False;
-  btnLimparLog.Transparent := False;
   btnLimparLog.Color := COR_BOTAO;
+  btnLimparLog.ParentBackground := False;
+  btnLimparLog.BevelOuter := bvNone;
+  btnLimparLog.Cursor := crHandPoint;
   btnLimparLog.Font.Color := COR_TEXTO;
 
   { Ativa o modo escuro dos controles comuns do Windows 11. }
