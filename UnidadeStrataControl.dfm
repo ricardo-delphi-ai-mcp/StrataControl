@@ -246,7 +246,7 @@ object FormularioStrataControl: TfFormularioStrataControl
     ParentColor = False
     StyleElements = []
     TabOrder = 2
-    object btnIniciar: TSpeedButton
+    object btnIniciar: TPanel
       Left = 0
       Top = 20
       Width = 256
@@ -260,7 +260,7 @@ object FormularioStrataControl: TfFormularioStrataControl
       ParentFont = False
       OnClick = btnIniciarClick
     end
-    object btnDesligar: TSpeedButton
+    object btnDesligar: TPanel
       Left = 274
       Top = 20
       Width = 256
@@ -274,7 +274,7 @@ object FormularioStrataControl: TfFormularioStrataControl
       ParentFont = False
       OnClick = btnDesligarClick
     end
-    object btnAbrirApi: TSpeedButton
+    object btnAbrirApi: TPanel
       Left = 578
       Top = 20
       Width = 222
@@ -287,7 +287,7 @@ object FormularioStrataControl: TfFormularioStrataControl
       ParentFont = False
       OnClick = btnAbrirApiClick
     end
-    object btnCopiarLog: TSpeedButton
+    object btnCopiarLog: TPanel
       Left = 818
       Top = 20
       Width = 222
@@ -300,7 +300,7 @@ object FormularioStrataControl: TfFormularioStrataControl
       ParentFont = False
       OnClick = btnCopiarLogClick
     end
-    object btnPastaLogs: TSpeedButton
+    object btnPastaLogs: TPanel
       Left = 1058
       Top = 20
       Width = 262
@@ -333,7 +333,7 @@ object FormularioStrataControl: TfFormularioStrataControl
     Font.Style = [fsBold]
     ParentFont = False
   end
-  object btnLimparLog: TSpeedButton
+  object btnLimparLog: TPanel
     Left = 1200
     Top = 612
     Width = 148
