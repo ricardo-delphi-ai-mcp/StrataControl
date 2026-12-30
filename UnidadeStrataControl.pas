@@ -138,8 +138,10 @@ var
 begin
   EnableImmersiveDarkMode(True);
   Color := COR_FUNDO;
+  Font.Name := 'Segoe UI';
   Font.Color := COR_TEXTO;
   lblTituloApp.Font.Color := COR_TEXTO;
+  lblTituloApp.Font.Height := -32;
   lblSubtitulo.Font.Color := COR_TEXTO_MUDO;
   lblModeloTituloStrata.Font.Color := COR_TEXTO_MUDO;
   lblModeloTituloPoly.Font.Color := COR_TEXTO_MUDO;
@@ -148,14 +150,47 @@ begin
   lblRegistro.Font.Color := COR_TEXTO_MUDO;
   lblRodapeEsq.Font.Color := COR_TEXTO;
   lblRodapeDir.Font.Color := COR_TEXTO_MUDO;
+
+  { Superficies e campos no tema escuro. }
   memoLog.Color := COR_CAMPO;
+  memoLog.Font.Name := 'Consolas';
+  memoLog.Font.Size := 13;
   memoLog.Font.Color := COR_TEXTO;
+  memoLog.BorderStyle := bsSingle;
   pnStrata.Color := COR_CARTAO;
   pnPoly.Color := COR_CARTAO;
-  pnAcoes.Color := COR_CARTAO;
+  pnAcoes.Color := COR_FUNDO;
   pnRodape.Color := COR_CARTAO;
+  pnAccStrata.Color := COR_STRATA;
+  pnAccPoly.Color := COR_POLY;
+  pnStrata.ParentBackground := False;
+  pnPoly.ParentBackground := False;
+  pnAccStrata.ParentBackground := False;
+  pnAccPoly.ParentBackground := False;
+  pnRodape.ParentBackground := False;
+  lblTituloStrata.Font.Color := COR_TEXTO;
+  lblTituloPoly.Font.Color := COR_TEXTO;
   lblStatusStrata.Font.Color := COR_TEXTO_MUDO;
   lblStatusPoly.Font.Color := COR_TEXTO_MUDO;
+
+  { Controles VCL nativos com cores consistentes. }
+  cbModeloStrata.Color := COR_BOTAO;
+  cbModeloPoly.Color := COR_BOTAO;
+  cbContextoStrata.Color := COR_BOTAO;
+  cbContextoPoly.Color := COR_BOTAO;
+  cbModeloStrata.Font.Color := COR_TEXTO;
+  cbModeloPoly.Font.Color := COR_TEXTO;
+  cbContextoStrata.Font.Color := COR_TEXTO;
+  cbContextoPoly.Font.Color := COR_TEXTO;
+  btnIniciar.Font.Color := clWhite;
+  btnIniciar.Font.Style := [fsBold];
+  btnDesligar.Font.Color := COR_TEXTO;
+  btnAbrirApi.Font.Color := COR_TEXTO;
+  btnCopiarLog.Font.Color := COR_TEXTO;
+  btnPastaLogs.Font.Color := COR_TEXTO;
+  btnLimparLog.Font.Color := COR_TEXTO;
+  pbAtividade.Style := pbstNormal;
+  pbAtividade.Position := 0;
 
   FPorta[saStrata] := LerPortaJson(CaminhoConfigStrata, PORTA_PADRAO_STRATA);
   FPorta[saPolyStrata] := LerPortaJson(CaminhoConfigPoly, PORTA_PADRAO_POLY);
